@@ -188,7 +188,6 @@ class CompositeDataset():
         
         for img_i in tqdm(range(num_images), desc='Compositing IoU: {}'.format(tgt_iou)):
         # for img_i in range(num_images):
-
             if debug:
                 print(f"Image: {img_i}")
 

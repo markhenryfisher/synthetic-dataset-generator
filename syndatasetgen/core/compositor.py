@@ -596,8 +596,8 @@ class  Compositor:
             rel_rot = (last_rot - rot) % (math.pi * 2)
             tmp_lbl_img = self.__render_lbl_canvas(c_label_img, c_label_img, position) 
             if debug:
-                vis.display_img(c_label_img, 'c_label_img') # input
-                vis.display_img(self.c_lbl_img, 'self.c_lbl_img') # current canvas
+                # vis.display_img(c_label_img, 'c_label_img') # input
+                # vis.display_img(self.c_lbl_img, 'self.c_lbl_img') # current canvas
                 vis.display_img(tmp_lbl_img, 'tmp_lbl') # poss. new canvas
 
             iou_mat = self.__compute_iou_matrix(tmp_lbl_img)
